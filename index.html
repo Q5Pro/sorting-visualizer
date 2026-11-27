@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!-- Made in discord.gg/codeshare · astra-dev.com.tr -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sorting Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Sorting Visualizer</h1>
+  <div class="bar">
+    <select id="algo">
+      <option value="bubble">Bubble sort</option>
+      <option value="insertion">Insertion sort</option>
+      <option value="selection">Selection sort</option>
+      <option value="merge">Merge sort</option>
+      <option value="quick" selected>Quick sort</option>
+    </select>
+    <label>Size <input id="size" type="range" min="10" max="150" value="60"></label>
+    <label>Speed <input id="speed" type="range" min="1" max="100" value="70"></label>
+    <button id="shuffle">Shuffle</button>
+    <button id="start">Sort</button>
+  </div>
+  <div class="stats">Comparisons: <b id="cmp">0</b> · Swaps/writes: <b id="swp">0</b></div>
+  <div id="bars" class="bars"></div>
+  <footer>Made in discord.gg/codeshare · astra-dev.com.tr</footer>
+  <script src="app.js"></script>
+</body>
+</html>

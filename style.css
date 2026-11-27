@@ -1,0 +1,20 @@
+/* Made in discord.gg/codeshare · astra-dev.com.tr */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, sans-serif; background: #111827; color: #e5e7eb;
+       min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 2rem 1rem; }
+h1 { margin-bottom: 1rem; }
+button { background: #6366f1; color: #fff; border: 0; border-radius: 6px; padding: .5rem 1rem;
+         font-size: 1rem; cursor: pointer; }
+button:hover { background: #4f46e5; }
+footer { margin-top: auto; padding-top: 2rem; font-size: .8rem; color: #6b7280; }
+
+.bar { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; margin-bottom: .75rem; }
+select { padding: .4rem; border-radius: 6px; background: #1f2937; color: #e5e7eb; border: 1px solid #374151; }
+.stats { margin-bottom: .75rem; color: #9ca3af; }
+.bars { display: flex; align-items: flex-end; gap: 1px; width: min(900px, 95vw); height: 380px;
+        background: #0b1220; border-radius: 8px; padding: 6px; }
+.bars div { flex: 1; background: #6366f1; border-radius: 2px 2px 0 0; }
+.bars .cmp { background: #facc15; }
+.bars .swp { background: #ef4444; }
+.bars .sorted { background: #22c55e; }
+button:disabled { opacity: .5; cursor: not-allowed; }
